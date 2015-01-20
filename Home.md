@@ -2,5 +2,5 @@ Welcome to the rails_setup wiki!
 
 * [setup_rails](../Setup-Rails) generator is a CL too for running the other generators.
 * [db_connect](../Multiple-Database-Connections) generator creates abstract connection class for multi db support
-* db_credentials generator sets up a file based credentials scheme
+* [db_credentials](../Database-credentials) generator sets up a file based credentials scheme
 * ssl_mode generator adds support for running webRick in SSL
