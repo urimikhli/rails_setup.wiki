@@ -12,10 +12,10 @@ This will:
 
 **You will need to create your own self signed certifications. Google "self signed certificate in rails".**
 
-Run Time Invokation:
+Run Time Invocation:
   * None SSL mode: 
 
-        $> rails s     #note: this is the standard invokation.
+        $> rails s     #note: this is the standard invocation.
   * SSL mode: 
 
         $> SSL=true rails s 
